@@ -7,8 +7,8 @@
 | **Language** | python3 |
 | **Solved On** | January 2, 2027 |
 | **Link** | [View Problem](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) |
-| **Runtime** | 63 ms |
-| **Memory** | 53.7 MB |
+| **Runtime** | 62 ms |
+| **Memory** | 53.8 MB |
 
 ## Problem Description
 
