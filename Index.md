@@ -7,4 +7,5 @@ All solved problems organized by pattern/category.
 - [Longest Consecutive Sequence](./LeetCode/Medium/Longest%20Consecutive%20Sequence) - *Medium*
 
 ## Greedy
+- [Lemonade Change](./LeetCode/Easy/Lemonade%20Change) - *Easy*
 - [Assign Cookies](./LeetCode/Easy/Assign%20Cookies) - *Easy*
