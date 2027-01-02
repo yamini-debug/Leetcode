@@ -7,6 +7,7 @@ All solved problems organized by pattern/category.
 - [Longest Consecutive Sequence](./LeetCode/Medium/Longest%20Consecutive%20Sequence) - *Medium*
 
 ## Greedy
+- [Maximum Units on a Truck](./LeetCode/Easy/Maximum%20Units%20on%20a%20Truck) - *Easy*
 - [Gas Station](./LeetCode/Medium/Gas%20Station) - *Medium*
 - [Jump Game II](./LeetCode/Medium/Jump%20Game%20II) - *Medium*
 - [Jump Game](./LeetCode/Medium/Jump%20Game) - *Medium*
