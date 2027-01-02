@@ -7,6 +7,7 @@ All solved problems organized by pattern/category.
 - [Longest Consecutive Sequence](./LeetCode/Medium/Longest%20Consecutive%20Sequence) - *Medium*
 
 ## Greedy
+- [Partition Labels](./LeetCode/Medium/Partition%20Labels) - *Medium*
 - [Insert Interval](./LeetCode/Medium/Insert%20Interval) - *Medium*
 - [Two City Scheduling](./LeetCode/Medium/Two%20City%20Scheduling) - *Medium*
 - [Maximum Units on a Truck](./LeetCode/Easy/Maximum%20Units%20on%20a%20Truck) - *Easy*
