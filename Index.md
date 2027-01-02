@@ -7,6 +7,7 @@ All solved problems organized by pattern/category.
 - [Longest Consecutive Sequence](./LeetCode/Medium/Longest%20Consecutive%20Sequence) - *Medium*
 
 ## Greedy
+- [Jump Game II](./LeetCode/Medium/Jump%20Game%20II) - *Medium*
 - [Jump Game](./LeetCode/Medium/Jump%20Game) - *Medium*
 - [Minimum Number of Arrows to Burst Balloons](./LeetCode/Medium/Minimum%20Number%20of%20Arrows%20to%20Burst%20Balloons) - *Medium*
 - [Non-overlapping Intervals](./LeetCode/Medium/Non-overlapping%20Intervals) - *Medium*
